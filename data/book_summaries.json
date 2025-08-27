@@ -1,0 +1,147 @@
+[
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "themes": [
+      "totalitarianism",
+      "surveillance",
+      "freedom",
+      "control",
+      "truth"
+    ],
+    "summary_short": "A dystopian classic about a society crushed under constant surveillance and propaganda. Winston Smith secretly rebels against the Party, seeking truth and human connection. Themes: totalitarian control, freedom, truth, and resistance.",
+    "summary_full": "George Orwell's '1984' imagines a totalitarian regime where the state controls information, language, and even thought. Winston Smith, a clerk in the Ministry of Truth, becomes disillusioned with the Party's fabricated reality and begins a forbidden relationship with Julia. As Winston seeks truth, he is hunted by the Thought Police and ultimately faces the terrifying power of O'Brien and Room 101. The novel explores surveillance, censorship, and the fragility of freedom in the face of ideological manipulation."
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "themes": [
+      "friendship",
+      "adventure",
+      "courage",
+      "magic"
+    ],
+    "summary_short": "Bilbo Baggins is swept into an adventure with a band of dwarves to reclaim their homeland from Smaug. Reluctant at first, Bilbo discovers courage, wit, and loyalty on the road. Themes: friendship, adventure, courage, and finding one's place.",
+    "summary_full": "In 'The Hobbit', the unassuming Bilbo Baggins is recruited by Gandalf to join Thorin Oakenshield and his company of dwarves on a quest to reclaim Erebor. Along the way, Bilbo outwits trolls, meets Gollum and acquires a mysterious ring, and proves himself with cleverness more than brute force. The story celebrates friendship and the unlikely hero's growth from comfort to courage."
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "themes": [
+      "friendship",
+      "magic",
+      "coming-of-age",
+      "good vs evil"
+    ],
+    "summary_short": "An orphan learns he is a wizard and attends Hogwarts, forging deep friendships and facing the dark legacy of Voldemort. Themes: friendship, bravery, and the wonder of magic.",
+    "summary_full": "Harry Potter discovers his magical heritage and enters Hogwarts School of Witchcraft and Wizardry. With friends Hermione and Ron, he uncovers the mystery of the Sorcerer's Stone and confronts the lingering threat of Voldemort. The book blends school adventure with themes of loyalty, courage, and moral choice."
+  },
+  {
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "themes": [
+      "friendship",
+      "sacrifice",
+      "good vs evil",
+      "journey"
+    ],
+    "summary_short": "Frodo Baggins inherits a powerful Ring and sets out with allies to destroy it. A sweeping journey of friendship and sacrifice. Themes: courage, loyalty, and the burden of power.",
+    "summary_full": "The first volume of 'The Lord of the Rings' follows Frodo and the Fellowship as they leave the Shire to destroy the One Ring. Pursued by Ringwraiths and tested by betrayal, the companions rely on trust and selflessness. Tolkien builds a world where the smallest person can change the course of the future."
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "themes": [
+      "justice",
+      "empathy",
+      "racism",
+      "coming-of-age"
+    ],
+    "summary_short": "Scout Finch grows up in the racially divided American South as her father defends an innocent Black man. Themes: justice, empathy, and moral courage.",
+    "summary_full": "Set in 1930s Alabama, the story is narrated by Scout Finch as her father, Atticus, defends Tom Robinson against a false accusation. Through Scout's eyes, we witness prejudice, kindness, and the complexity of human behavior. The novel is a plea for empathy and justice."
+  },
+  {
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "themes": [
+      "war",
+      "friendship",
+      "words",
+      "death"
+    ],
+    "summary_short": "Narrated by Death, a young girl in Nazi Germany finds solace in stolen books and friendship. Themes: the power of words, love, and loss during war.",
+    "summary_full": "Liesel Meminger discovers the comfort of books while living with foster parents in wartime Germany. Her friendship with Rudy and the hidden Jewish man Max shows the quiet heroism born from compassion. Death's narration underscores the fragility and beauty of life amid brutality."
+  },
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "themes": [
+      "destiny",
+      "journey",
+      "self-discovery",
+      "dreams"
+    ],
+    "summary_short": "A shepherd follows a recurring dream across the desert in search of treasure, learning to listen to his heart. Themes: purpose, destiny, and personal legend.",
+    "summary_full": "Santiago's quest leads him from Spain to Egypt, where he discovers that pursuing one's Personal Legend requires faith, resilience, and attention to life's omens. The allegorical tale encourages readers to seek meaning and trust the journey."
+  },
+  {
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "themes": [
+      "friendship",
+      "guilt",
+      "redemption",
+      "family"
+    ],
+    "summary_short": "A story of friendship and betrayal between two boys in Afghanistan and the search for redemption. Themes: guilt, loyalty, and forgiveness.",
+    "summary_full": "Amir and Hassan grow up together in Kabul until political turmoil and a single act of cowardice reshape their lives. Years later, Amir seeks to right past wrongs. The novel explores personal and national wounds."
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "themes": [
+      "politics",
+      "ecology",
+      "power",
+      "destiny"
+    ],
+    "summary_short": "On the desert planet Arrakis, Paul Atreides navigates political intrigue, prophecy, and survival. Themes: power, ecology, and destiny.",
+    "summary_full": "Paul's family accepts stewardship of Arrakis, source of the spice melange. Betrayal forces Paul and his mother into the desert among the Fremen, where he embraces a mythic role. The novel fuses ecology and politics."
+  },
+  {
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "themes": [
+      "magic",
+      "music",
+      "ambition",
+      "legend"
+    ],
+    "summary_short": "Kvothe recounts his rise from orphan to renowned arcanist and musician. Themes: talent, obsession, and the stories we tell.",
+    "summary_full": "Told as a framed narrative, Kvothe describes trauma, study at the University, and encounters with the mysterious Chandrian. The prose highlights the cost of brilliance and hunger for knowledge."
+  },
+  {
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "themes": [
+      "strategy",
+      "discipline",
+      "warfare",
+      "leadership"
+    ],
+    "summary_short": "A treatise on strategy and leadership that extends beyond the battlefield. Themes: planning, adaptability, and knowledge of self and opponent.",
+    "summary_full": "This classic work distills principles of conflict: winning without fighting, leveraging terrain and timing, and understanding morale. Its concise aphorisms influence business and personal decision-making."
+  },
+  {
+    "title": "The Fault in Our Stars",
+    "author": "John Green",
+    "themes": [
+      "love",
+      "mortality",
+      "illness",
+      "coming-of-age"
+    ],
+    "summary_short": "Two teens with cancer fall in love while confronting the limits of time. Themes: love, grief, and meaning.",
+    "summary_full": "Hazel and Gus meet in a support group and form a bond that carries them to Amsterdam and beyond. The novel balances humor and heartbreak while asking what makes a life significant."
+  }
+]

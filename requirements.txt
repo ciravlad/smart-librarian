@@ -1,0 +1,6 @@
+openai>=1.50.2
+chromadb>=0.5.4
+tiktoken>=0.7.0
+streamlit>=1.36.0
+pydantic>=2.8.0
+numpy>=1.26.4
